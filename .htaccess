@@ -1,0 +1,7 @@
+# PPDB .htaccess Configuration
+# Ultra minimal for XAMPP Windows
+
+# Basic protection only
+<Files "*.sql">
+    Require all denied
+</Files>
